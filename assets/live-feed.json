@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:50:08Z",
+  "updatedAt": "2026-12-16T23:50:27Z",
   "latestDate": "2026-12-15",
   "count": 36,
   "items": [
@@ -59,6 +59,25 @@
       "live": true,
       "githubRepo": "",
       "projectPage": ""
+    },
+    {
+      "id": "live-2612.25016",
+      "arxivId": "2612.25016",
+      "title": "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing",
+      "category": "2026 · Core & World RL",
+      "domain": "policy-trust",
+      "year": 2026,
+      "authors": "Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, Trung Bui, Branislav Kveton, Yong Jae Lee, Mohit Bansal",
+      "description": "(2026-12-15) — IDEdit is a task-aware, 4D-informed preservation score that uses spatial masking, monocular depth estimation, and optical flow to evaluate and improve instruction-based video editing via preservation-guided dat…",
+      "publishedAt": "2026-12-15",
+      "venue": "",
+      "hasMath": false,
+      "url": "https://arxiv.org/abs/2612.25016",
+      "file": "",
+      "body": "# IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing\n\nFirst public date: 2026-12-15.\n\nAuthors: Yidong Huang, Subhojyoti Mukherjee, Krishna Kumar Singh, Trung Bui, Branislav Kveton, Yong Jae Lee, Mohit Bansal.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nInstruction-based video editing requires executing the desired transformation while preserving the underlying content, structure, and motion of the source video. However, existing evaluation and reward signals struggle to distinguish intended edits from unintended changes. Vision-language models often overlook subtle spatial and temporal distortions, while pixel-based metrics penalize legitimate appearance transformations. To address these limitations, we introduce IDEdit, a task-aware, 4D-informed preservation score that explicitly evaluates regional appearance preservation and spatiotemporal structural consistency. By leveraging spatial masking, monocular depth estimation, and optical flow, IDEdit provides preservation signals that remain reliable under substantial appearance transformations. Moreover, beyond evaluation, we leverage these signals to improve video editing through preservation-guided data curation and reinforcement fine-tuning (RFT), where our 4D preservation score serves as a reward alongside instruction-following feedback. Across roughly 2,000 edited videos, IDEdit achieves the highest preservation failure detection AUROC among automatic metrics (0.835 overall), while showing stronger alignment with human preservation judgments across local and global edits. At the same training budget of 200K video pairs, filtering with IDEdit raises Kiwi-Edit's FiVE-Bench editing accuracy from 42.4% to 58.2% and reduces perceptual error in unedited regions. As an RFT reward, IDEdit nearly halves structure distance relative to base Kiwi-Edit (85.48 to 43.57). Human evaluators also favor the resulting edits for preservation, with a net preference margin of 35.8 percentage points over the base model.\n\nKeywords: instruction-based video editing, vision-language models, spatial masking, monocular depth estimation, optical flow, spatiotemporal structural consistency, regional appearance preservation, 4D-informed preservation score.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-15 and reflects the authors' public preprint abstract (`arXiv:2612.25016`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.25016](https://arxiv.org/abs/2612.25016)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.25016)\n* Project page: [https://idedit-adobe.github.io/](https://idedit-adobe.github.io/)",
+      "live": true,
+      "githubRepo": "",
+      "projectPage": "https://idedit-adobe.github.io/"
     },
     {
       "id": "live-2612.24999",
@@ -664,25 +683,6 @@
       "url": "https://arxiv.org/abs/2612.23995",
       "file": "",
       "body": "# STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs\n\nFirst public date: 2026-12-15.\n\nAuthors: Yukun Zuo, Xinyuan Yuan, Wandong Zhang, Kailun Yang, Zhao Chen, Jie Fu.\n\nClassification: 2026 · Embodied context (live auto-indexed preprint).\n\n## Abstract & key idea\n\nBillion-parameter vision-language-action (VLA) models demand server GPUs yet degrade under visual shifts, while sub-million-parameter policies fail under appearance changes despite distillation, and augmentation leaves intra-group collapse and action drift unresolved. We present STAR (STratified invariance and Action Refinement), learning robustness from clean demonstrations alone by using each clean view to teach its online-corrupted copy. Stratified Invariance Distillation (SID) aligns clean and corrupted pre-fusion features with task-camera-stratified variance and covariance penalties to prevent collapse. Self-Distilled Action Refinement (SDAR) refines action chunks through cross-attention over unpooled spatial maps and distills stop-gradient clean actions into corrupted ones before and after refinement. Trained from scratch on LIBERO, STAR-0.5M (0.59M, 4.28 ms) reaches 96.45% clean and 65.95% LIBERO-Plus success, beating MINERVA-0.5M by 29.50 points and every unified 7B VLA on Plus, while STAR-5M (4.96M) reaches 97.80% clean and 66.88% perturbed success, surpassing four-checkpoint RL-tuned RIPT-VLA.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-15 and reflects the authors' public preprint abstract (`arXiv:2612.23995`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.23995](https://arxiv.org/abs/2612.23995)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.23995)",
-      "live": true,
-      "githubRepo": "",
-      "projectPage": ""
-    },
-    {
-      "id": "live-2612.23921",
-      "arxivId": "2612.23921",
-      "title": "RuleZero: Rule-First Self-Play for Visual Reasoning",
-      "category": "2026 · Core & World RL",
-      "domain": "policy-trust",
-      "year": 2026,
-      "authors": "Yuan Zhang, Junwen Pan, Qizhe Zhang, Tao Huang, Jinchang Xu, Kuan Cheng, Wen Zhou, Shanghang Zhang",
-      "description": "(2026-12-15) — Self-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rel…",
-      "publishedAt": "2026-12-15",
-      "venue": "",
-      "hasMath": false,
-      "url": "https://arxiv.org/abs/2612.23921",
-      "file": "",
-      "body": "# RuleZero: Rule-First Self-Play for Visual Reasoning\n\nFirst public date: 2026-12-15.\n\nAuthors: Yuan Zhang, Junwen Pan, Qizhe Zhang, Tao Huang, Jinchang Xu, Kuan Cheng, Wen Zhou, Shanghang Zhang.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nSelf-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre-collected images inherently constrains the scope of generated tasks, while majority-voted pseudo-labels restrict the model's learning to collective consensus, ultimately bottlenecking its improvement potential. In this work, we present RuleZero, a Rule-first Self-Improvement framework that enables VLMs to boost their reasoning capabilities via verified labels, requiring zero pre-collected visual data or human intervention. Specifically, RuleZero employs three co-evolving roles initialized from a single base VLM: a Proposer that plans task rules, a Synthesizer that programmatically renders rule-governed visual tasks (e.g., grid transformations) with code-verified golden labels, and a Solver that resolves challenges through multimodal reasoning. Furthermore, the rule-first formulation enables Modality Mirror Views: information-equivalent textual and visual encodings of the same task. Based on these views, we introduce a Visual Bridging Reward that prioritizes instances solvable through textual descriptions but challenging when presented visually, reducing reliance on modality-specific shortcuts. Finally, the three roles are trained using Group Relative Policy Optimization, with visual bridging rewards for the Proposer and Synthesizer and correctness rewards for the Solver. Experiments show that RuleZero achieves substantial gains in spatial intelligence, mathematics, and code with absolute zero data, demonstrating generalization beyond its self-generated visual reasoning tasks.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-15 and reflects the authors' public preprint abstract (`arXiv:2612.23921`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.23921](https://arxiv.org/abs/2612.23921)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.23921)",
       "live": true,
       "githubRepo": "",
       "projectPage": ""
