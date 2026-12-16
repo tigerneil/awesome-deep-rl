@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:40:37Z",
+  "updatedAt": "2026-12-16T16:50:08Z",
   "latestDate": "2026-12-15",
   "count": 36,
   "items": [
@@ -365,6 +365,25 @@
       "projectPage": ""
     },
     {
+      "id": "live-2612.24502",
+      "arxivId": "2612.24502",
+      "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+      "category": "2026 · Core & World RL",
+      "domain": "policy-trust",
+      "year": 2026,
+      "authors": "Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, Xing Sun, Xiaojuan Qi",
+      "description": "(2026-12-15) — TileStream, a codec-based omni vision-language model, interleaves visual tiles, aligned audio, and text in causal one-second windows and uses codec bitcost to set spatial granularity, enabling efficient offline…",
+      "publishedAt": "2026-12-15",
+      "venue": "",
+      "hasMath": false,
+      "url": "https://arxiv.org/abs/2612.24502",
+      "file": "",
+      "body": "# TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding\n\nFirst public date: 2026-12-15.\n\nAuthors: Kaichen Zhang, Wei Liu, Wei Huang, Peixian Chen, Weibo Gu, Xing Sun, Xiaojuan Qi.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nOffline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned audio, and text in causal one-second windows, so one model handles offline QA and incremental streaming, and its language model decides when to respond and at what output rate. To keep this video input efficient, its tokenizer uses codec bitcost to set the spatial granularity of RGB observations: predictable neighboring regions are merged into coarse tiles, while regions with higher coding cost retain finer granularity. This preserves full spatial coverage of every sampled frame and reuses the pretrained RGB vision encoder, allowing a single post-training stage on approximately 10.2B tokens to adapt Qwen3.5-9B to both settings. Across six benchmarks, TileStream uses 2.5--3.5 fewer visual tokens than dense input, and for a 256-frame prefix its time to first token falls from 10.50,s to 3.51,s. It achieves 63.08 on OVO-Bench and 57.51 on StreamingBench, outperforming codec-based models by over 9 points and matching its base model on OVO-Bench (+0.46), while improving StreamingBench by 9.28 points and Video-MME-v2 accuracy by 4.28 points.\n\nKeywords: codec-based omni VLM, offline video QA, streaming audio-visual interaction, visual tiles, aligned audio, causal one-second windows, codec bitcost, spatial granularity.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-15 and reflects the authors' public preprint abstract (`arXiv:2612.24502`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.24502](https://arxiv.org/abs/2612.24502)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.24502)\n* Code: [https://github.com/kcz358/TileStream](https://github.com/kcz358/TileStream)\n* Project page: [https://kcz358.github.io/TileStream/](https://kcz358.github.io/TileStream/)",
+      "live": true,
+      "githubRepo": "https://github.com/kcz358/TileStream",
+      "projectPage": "https://kcz358.github.io/TileStream/"
+    },
+    {
       "id": "live-2612.24470",
       "arxivId": "2612.24470",
       "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
@@ -664,25 +683,6 @@
       "url": "https://arxiv.org/abs/2612.23921",
       "file": "",
       "body": "# RuleZero: Rule-First Self-Play for Visual Reasoning\n\nFirst public date: 2026-12-15.\n\nAuthors: Yuan Zhang, Junwen Pan, Qizhe Zhang, Tao Huang, Jinchang Xu, Kuan Cheng, Wen Zhou, Shanghang Zhang.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nSelf-play has emerged as a key paradigm for large language models to achieve recursive self-improvement through self-generated reasoning tasks. However, existing self-play methods for vision-language models rely on external image collections or pseudo-labels. The reliance on pre-collected images inherently constrains the scope of generated tasks, while majority-voted pseudo-labels restrict the model's learning to collective consensus, ultimately bottlenecking its improvement potential. In this work, we present RuleZero, a Rule-first Self-Improvement framework that enables VLMs to boost their reasoning capabilities via verified labels, requiring zero pre-collected visual data or human intervention. Specifically, RuleZero employs three co-evolving roles initialized from a single base VLM: a Proposer that plans task rules, a Synthesizer that programmatically renders rule-governed visual tasks (e.g., grid transformations) with code-verified golden labels, and a Solver that resolves challenges through multimodal reasoning. Furthermore, the rule-first formulation enables Modality Mirror Views: information-equivalent textual and visual encodings of the same task. Based on these views, we introduce a Visual Bridging Reward that prioritizes instances solvable through textual descriptions but challenging when presented visually, reducing reliance on modality-specific shortcuts. Finally, the three roles are trained using Group Relative Policy Optimization, with visual bridging rewards for the Proposer and Synthesizer and correctness rewards for the Solver. Experiments show that RuleZero achieves substantial gains in spatial intelligence, mathematics, and code with absolute zero data, demonstrating generalization beyond its self-generated visual reasoning tasks.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-15 and reflects the authors' public preprint abstract (`arXiv:2612.23921`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.23921](https://arxiv.org/abs/2612.23921)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.23921)",
-      "live": true,
-      "githubRepo": "",
-      "projectPage": ""
-    },
-    {
-      "id": "live-2612.23918",
-      "arxivId": "2612.23918",
-      "title": "SpeCo: Unifying Draft Model Training for Speculative Decoding",
-      "category": "2026 · Core & World RL",
-      "domain": "policy-trust",
-      "year": 2026,
-      "authors": "Peixiang Tan, Shuang Li, Runping Chen, Shuai Yuan, Jihuan Li, Yiran Xiong, Hengan Zhou, Minjie Zhang et al",
-      "description": "(2026-12-15) — Speculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter traini…",
-      "publishedAt": "2026-12-15",
-      "venue": "",
-      "hasMath": true,
-      "url": "https://arxiv.org/abs/2612.23918",
-      "file": "",
-      "body": "# SpeCo: Unifying Draft Model Training for Speculative Decoding\n\nFirst public date: 2026-12-15.\n\nAuthors: Peixiang Tan, Shuang Li, Runping Chen, Shuai Yuan, Jihuan Li, Yiran Xiong, Hengan Zhou, Minjie Zhang et al.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nSpeculative decoding accelerates large language model (LLM) inference and rollout-intensive workflows such as reinforcement learning (RL). However, newly released target models require standalone drafter training, while policy updates during RL may rapidly degrade fixed drafters. We introduce SpeCo, a unified framework supporting both standalone pre-training and online co-training alongside iteratively updated RL policies. For standalone training, SpeCo decouples target feature generation from drafter optimization via asynchronous execution and reference-based delivery. For online co-training, SpeCo reuses rollout responses and captures target features during existing old-policy computations, eliminating redundant forward passes. Furthermore, acceptance-guided control and coordinated weight publication minimize adaptation overhead across synchronous and asynchronous RL, while Bubble Time overlaps drafter updates with rollout idle windows. By reusing RL computation and hiding adaptation overhead, SpeCo accelerates RL training while producing an optimized drafter on the fly. Experiments with Qwen3-8B demonstrate that SpeCo achieves rollout and end-to-end training-step speedups of $2.80\\times$ and $1.50\\times$ on GPUs, and $2.68\\times$ and $1.58\\times$ on NPUs, respectively, including all online adaptation costs. In standalone training, SpeCo matches mainstream acceptance lengths across two hardware platforms and five datasets, while timing measurements further exhibit modestly lower training step latency and reduced data waiting overhead. Code is released at https://github.com/verl-project/verl-SpeCo.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-15 and reflects the authors' public preprint abstract (`arXiv:2612.23918`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.23918](https://arxiv.org/abs/2612.23918)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.23918)",
       "live": true,
       "githubRepo": "",
       "projectPage": ""
