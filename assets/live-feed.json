@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:11:01Z",
+  "updatedAt": "2026-12-18T21:41:31Z",
   "latestDate": "2026-12-17",
   "count": 36,
   "items": [
@@ -21,6 +21,25 @@
       "live": true,
       "githubRepo": "",
       "projectPage": ""
+    },
+    {
+      "id": "live-2612.29367",
+      "arxivId": "2612.29367",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "category": "2026 · Embodied context",
+      "domain": "embodied-vla",
+      "year": 2026,
+      "authors": "Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski et al",
+      "description": "(2026-12-17) — A controllable safety-critical world model generates safe and unsafe driving futures from visual history, ego meta-action, and safety labels, enabling safety benchmarking and policy fine-tuning that reduces uns…",
+      "publishedAt": "2026-12-17",
+      "venue": "",
+      "hasMath": false,
+      "url": "https://arxiv.org/abs/2612.29367",
+      "file": "",
+      "body": "# DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies\n\nFirst public date: 2026-12-17.\n\nAuthors: Shuhong Zheng, Sushant Veer, Thomas Tian, Han Qi, Yulong Cao, Chaowei Xiao, Yan Wang, Igor Gilitschenski et al.\n\nClassification: 2026 · Embodied context (live auto-indexed preprint).\n\n## Abstract & key idea\n\nWorld models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/.\n\nKeywords: world models, safety-critical world model, controllable generation, pretrained world model, visual history, ego meta-action, safety label, hazardous continuations.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-17 and reflects the authors' public preprint abstract (`arXiv:2612.29367`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.29367](https://arxiv.org/abs/2612.29367)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.29367)\n* Project page: [https://zsh2000.github.io/dangerworld/](https://zsh2000.github.io/dangerworld/)",
+      "live": true,
+      "githubRepo": "",
+      "projectPage": "https://zsh2000.github.io/dangerworld/"
     },
     {
       "id": "live-2612.29351",
@@ -664,25 +683,6 @@
       "url": "https://arxiv.org/abs/2612.28310",
       "file": "",
       "body": "# PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models\n\nFirst public date: 2026-12-17.\n\nAuthors: Shengyuan Wang, Chunjia Zhu, Fengli Xu, Wei Wu, Chen Gao, Yong Li.\n\nClassification: 2026 · Embodied RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nBimanual piano playing is a demanding test of dexterous manipulation. Reinforcement learning for this task typically trains a separate model-free policy for each piece over millions of environment steps, and the contact physics it acquires remains implicit in a value function tied to that piece's score. Different pieces, however, share the same hand and key dynamics and differ only in the score, which also specifies the reward directly. We introduce PianoDream, a differentiable world-model reinforcement learning method that learns a single score-independent model of these dynamics and turns a score into motion by differentiating its reward through a few predicted steps. Three designs adapt it to contact-rich control: idle fingers are prepared before their notes, short rollouts cover the near-term effects of each action, and state values are learned at real states for the current policy. Across the 12 ETUDE-12 pieces, PianoDream reaches a mean F1 of 0.785, compared with 0.561 for DroQ, scores higher on every piece, and reaches 0.522 after only 64k environment steps, compared with 0.122. One multi-piece PianoDream policy plays ten held-out pieces zero-shot with F1 0.516, compared with 0.270 for DroQ. Our analysis bounds the policy-gradient error by model and critic errors, explaining why a few model steps from real states suffice and why experience transfers across pieces only with reachable goals.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-17 and reflects the authors' public preprint abstract (`arXiv:2612.28310`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.28310](https://arxiv.org/abs/2612.28310)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.28310)",
-      "live": true,
-      "githubRepo": "",
-      "projectPage": ""
-    },
-    {
-      "id": "live-2612.28305",
-      "arxivId": "2612.28305",
-      "title": "VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization",
-      "category": "2026 · Core & World RL",
-      "domain": "llm-alignment-reasoning",
-      "year": 2026,
-      "authors": "Van Thanh Pham, Duy Tung Doan, Dzung Nguyen, Dinh Viet Sang, Dung D. Le, Khac Hoai Nam Bui",
-      "description": "(2026-12-17) — Reinforcement learning with verifiable rewards (RLVR) has emerged as a promising approach for improving the reasoning capabilities of large language models. Trajectory-level methods provide only a single learni…",
-      "publishedAt": "2026-12-17",
-      "venue": "",
-      "hasMath": false,
-      "url": "https://arxiv.org/abs/2612.28305",
-      "file": "",
-      "body": "# VDRA: Value Dispersion-Guided Rollout Allocation for Segment-level Policy Optimization\n\nFirst public date: 2026-12-17.\n\nAuthors: Van Thanh Pham, Duy Tung Doan, Dzung Nguyen, Dinh Viet Sang, Dung D. Le, Khac Hoai Nam Bui.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nReinforcement learning with verifiable rewards (RLVR) has emerged as a promising approach for improving the reasoning capabilities of large language models. Trajectory-level methods provide only a single learning signal for an entire response, whereas segment-level training enables finer-grained credit assignment by evaluating intermediate reasoning states. However, existing segment-level approaches often rely on learned process reward models, whose predictions are not directly grounded in verifiable outcomes, or Monte Carlo rollouts, which are typically allocated without regard to how precisely each state's value is already estimated. We propose VDRA, a Value Dispersion-Guided Rollout Allocation framework that improves the efficiency of segment-level RLVR while retaining verifier-grounded Monte Carlo estimation. VDRA redistributes a fixed budget of main rollouts according to prospective child-value dispersion, estimated before expansion with a lightweight short-horizon proxy, and weights each node by how its sampling error propagates to existing advantages through value backup. On mathematical reasoning benchmarks, VDRA improves macro-average accuracy over uniform segment-level allocation at the 1.5B and 7B scales, and on Qwen3-1.7B it reaches the highest accuracy among five RLVR methods after 10 training GPU-hours.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-17 and reflects the authors' public preprint abstract (`arXiv:2612.28305`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.28305](https://arxiv.org/abs/2612.28305)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.28305)",
       "live": true,
       "githubRepo": "",
       "projectPage": ""
