@@ -282,6 +282,7 @@ Illustrations:
 * [PARL](https://github.com/PaddlePaddle/PARL) 
 * [DI-engine: a generalized decision intelligence engine. It supports various Deep RL algorithms](https://github.com/opendilab/DI-engine)
 * [PPO x Family: Course in Chinese for Deep RL](https://github.com/opendilab/PPOxFamily)
+* [Modo: MuJoCo Push-T and Push-L environments with a benchmark that checks whether learned world models rank policies like physics](https://github.com/CLICKPCLICK/modo-sim)
 
 ## Unsupervised
 
