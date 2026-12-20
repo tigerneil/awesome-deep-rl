@@ -282,6 +282,7 @@ Illustrations:
 * [PARL](https://github.com/PaddlePaddle/PARL) 
 * [DI-engine: a generalized decision intelligence engine. It supports various Deep RL algorithms](https://github.com/opendilab/DI-engine)
 * [PPO x Family: Course in Chinese for Deep RL](https://github.com/opendilab/PPOxFamily)
+* [Handel: LLM agents, bots and a self-play PPO agent negotiating in a property-trading board game](https://github.com/zorzalabs/handel)
 
 ## Unsupervised
 
