@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:27:23Z",
+  "updatedAt": "2026-12-24T22:34:55Z",
   "latestDate": "2026-12-23",
   "count": 36,
   "items": [
@@ -78,6 +78,25 @@
       "live": true,
       "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
       "projectPage": "https://www.inclusion-ai.org/Agent-Venus/"
+    },
+    {
+      "id": "live-2612.39608",
+      "arxivId": "2612.39608",
+      "title": "Polyphase Looped Language Models",
+      "category": "2026 · Core & World RL",
+      "domain": "policy-trust",
+      "year": 2026,
+      "authors": "Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge",
+      "description": "(2026-12-23) — Polyphase looped language models estimate a distribution over latent states by computing multiple neighboring states in one forward pass, improving validation loss, benchmark accuracy, and reasoning performance…",
+      "publishedAt": "2026-12-23",
+      "venue": "",
+      "hasMath": false,
+      "url": "https://arxiv.org/abs/2612.39608",
+      "file": "",
+      "body": "# Polyphase Looped Language Models\n\nFirst public date: 2026-12-23.\n\nAuthors: Zekun Wang, Shijie Geng, Huiyuan Chen, Chuanneng Sun, Zekai Wang, Yingqiang Ge.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nA language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the loop of its own. A polyphase looped language model instead parameterizes a neighborhood of the state that its loop has reached with a sinusoidal embedding of a phase, and computes K states in this neighborhood side by side in one forward pass. It predicts with the average of their next-token distributions and is trained on the negative log-likelihood of this average. From 140M to 1.3B parameters, polyphase models reach a lower validation loss and a higher LAMBADA accuracy and CORE than the looped language model Parcae with the same parameters and training tokens, and their training remains stable without any of the techniques that prior looped language models rely on. A model that decodes one state under the same training is comparable to Parcae. Polyphase models also reach the final loss of Parcae with fewer training tokens and generate tokens faster. Directly after pretraining, they score higher than Parcae on ARC, HellaSwag, PIQA and BBH at every size. After the same post-training on math problems, they solve more problems of GSM8K and MATH-500 at 370M parameters and above.\n\nKeywords: latent-variable model, latent state, looped language models, inductive bias, point estimate, polyphase looped language model, sinusoidal embedding, phase.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-23 and reflects the authors' public preprint abstract (`arXiv:2612.39608`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.39608](https://arxiv.org/abs/2612.39608)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.39608)\n* Code: [https://github.com/ndrsn0208/Polyphase-Looped-Language-Models](https://github.com/ndrsn0208/Polyphase-Looped-Language-Models)",
+      "live": true,
+      "githubRepo": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models",
+      "projectPage": ""
     },
     {
       "id": "live-2612.39601",
@@ -667,25 +686,6 @@
       "live": true,
       "githubRepo": "",
       "projectPage": ""
-    },
-    {
-      "id": "live-2612.38306",
-      "arxivId": "2612.38306",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "category": "2026 · Embodied context",
-      "domain": "embodied-vla",
-      "year": 2026,
-      "authors": "Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, Wenzhen Li, Xinchao Wang, Yongbin Zheng, Xiaohong Liu",
-      "description": "(2026-12-23) — WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
-      "publishedAt": "2026-12-23",
-      "venue": "",
-      "hasMath": false,
-      "url": "https://arxiv.org/abs/2612.38306",
-      "file": "",
-      "body": "# WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model\n\nFirst public date: 2026-12-23.\n\nAuthors: Guangyang Wu, Zhibin Qin, Wenting Luan, Xiufeng Song, Wenzhen Li, Xinchao Wang, Yongbin Zheng, Xiaohong Liu.\n\nClassification: 2026 · Embodied context (live auto-indexed preprint).\n\n## Abstract & key idea\n\nRobot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.\n\nKeywords: robot-use agents, language-model agent, world model, plan sufficiency, foveated model, open-weights agent model, environment steps, model calls.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-23 and reflects the authors' public preprint abstract (`arXiv:2612.38306`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.38306](https://arxiv.org/abs/2612.38306)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.38306)\n* Code: [https://github.com/WURO-AI/WorldRUA](https://github.com/WURO-AI/WorldRUA)\n* Project page: [https://wuro-ai.github.io/WorldRUA/](https://wuro-ai.github.io/WorldRUA/)",
-      "live": true,
-      "githubRepo": "https://github.com/WURO-AI/WorldRUA",
-      "projectPage": "https://wuro-ai.github.io/WorldRUA/"
     }
   ]
 }
