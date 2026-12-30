@@ -134,6 +134,7 @@ Latest curated notes, ordered by first public date. Conference acceptances (Neur
 * [RLiD: Decision-plane RL for language agents](RLiD.md) — 2 Nov 2026. Single-pass action-menu optimization and trajectory distillation.
 * [ANTE: Verified-belief world models for coding agents](ANTE.md) — 11 Oct 2026. Pre-action outcome forecasts and belief-anchored credit on SWE-bench.
 * [EnvACE: Environment rehearsal for agentic RL](EnvACE.md) — 6 Aug 2026. Tool-agent RL; not a physical-robot result.
+* [NeuroMAS: Joint RL of role-free multi-agent LLM networks](NeuroMAS.md) — 16 May 2026 · **STAI-X 2026**. Per-agent LoRA adapters trained with REINFORCE from one shared terminal reward; depth, width, connectivity, and progressive growth as scaling axes.
 * [SkillRL: Recursive skill-augmented agentic RL](SkillRL.md) — 9 Feb 2026 · **NeurIPS 2026**. Co-evolves an experience-distilled hierarchical `SkillBank` alongside GRPO policy updates.
 * [SDPO: Reinforcement learning via self-distillation](SDPO.md) — 28 Jan 2026 · **ICML 2026**. Token-level on-policy distillation from a feedback-conditioned self-teacher across code, tools, and science.
 * [MemRL: Runtime RL on episodic agent memory](MemRL.md) — 6 Jan 2026 · **NeurIPS 2026**. Non-parametric Q-value utility updates for two-phase episodic memory retrieval.
