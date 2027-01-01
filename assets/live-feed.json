@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:40:22Z",
+  "updatedAt": "2027-01-01T23:21:39Z",
   "latestDate": "2026-12-31",
   "count": 36,
   "items": [
@@ -555,6 +555,25 @@
       "projectPage": ""
     },
     {
+      "id": "live-2612.49973",
+      "arxivId": "2612.49973",
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "category": "2026 · Core & World RL",
+      "domain": "llm-alignment-reasoning",
+      "year": 2026,
+      "authors": "Cai Xu, Zheyuan Yang, Yilun Zhao",
+      "description": "(2026-12-31) — Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the targ…",
+      "publishedAt": "2026-12-31",
+      "venue": "",
+      "hasMath": false,
+      "url": "https://arxiv.org/abs/2612.49973",
+      "file": "",
+      "body": "# ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design\n\nFirst public date: 2026-12-31.\n\nAuthors: Cai Xu, Zheyuan Yang, Yilun Zhao.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nAblation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-8B. To evaluate both tasks, we introduce Ablation-Eval, a benchmark of 1,000 expert-annotated instances with target-specific rubrics. On a 200-instance evaluation subset, ABForge-8B improves objective identification from 45.8 to 59.2 and experiment synthesis from 51.8 to 67.8, outperforming all evaluated open-source models released before it, including much larger ones. It also improves over the base model on the external AbGen and AblationBench benchmarks. Removing the audit loop lowers experiment synthesis by 10.3 points. These results point to paper-grounded post-training as a path toward LLMs that design reliable experiments.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-31 and reflects the authors' public preprint abstract (`arXiv:2612.49973`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.49973](https://arxiv.org/abs/2612.49973)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.49973)\n* Code: [https://github.com/SlowGuess/Abforge](https://github.com/SlowGuess/Abforge)",
+      "live": true,
+      "githubRepo": "https://github.com/SlowGuess/Abforge",
+      "projectPage": ""
+    },
+    {
       "id": "live-2612.49972",
       "arxivId": "2612.49972",
       "title": "DOTS: Demonstration-Guided Humanoid Obstacle Course Traversal from Single-Obstacle Motions",
@@ -664,25 +683,6 @@
       "url": "https://arxiv.org/abs/2612.49845",
       "file": "",
       "body": "# DriveOPD: Multi-Teacher On-Policy Distillation for Closed-Loop Autonomous Driving\n\nFirst public date: 2026-12-31.\n\nAuthors: Yubing Gao, Rui Cai, Qifeng Li, Zhiliu Liu, Xinyan Chen, Sizhuo Zhou, Neng Zhang, Hang Xu et al.\n\nClassification: 2026 · Embodied RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nCombining the complementary strengths of multiple driving experts trained via reinforcement learning (RL) offers an appealing route to a unified planner with strong closed-loop performance. However, inefficient exploration complicates expert training, while distribution shifts hinder closed-loop capability transfer. We propose DriveOPD, an efficient framework that enables specialized policy improvement and closed-loop capability consolidation for flow-matching planners. DriveOPD introduces structured exploration in second-order-difference space, inducing temporally correlated trajectory perturbations for efficient RL. Using this strategy, we first train specialized experts on scenario subsets identified by distinct failure modes. Their complementary capabilities are then distilled into a unified student planner through closed-loop multi-teacher on-policy distillation (OPD). Experts supervise the student at both the environment states induced by its driving decisions and the intermediate flow states visited during trajectory generation. Efficient optimization is achieved through single-point flow approximation for RL and local velocity-field matching for OPD, without backpropagating through full flow integration. Experiments on nuPlan and interPlan demonstrate state-of-the-art planning performance, with DriveOPD outperforming the strongest prior methods by 4.84/2.28 points (NR/R) on Test14-hard and 3.41/7.09 points on interPlan10/Full.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-31 and reflects the authors' public preprint abstract (`arXiv:2612.49845`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.49845](https://arxiv.org/abs/2612.49845)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.49845)",
-      "live": true,
-      "githubRepo": "",
-      "projectPage": ""
-    },
-    {
-      "id": "live-2612.49801",
-      "arxivId": "2612.49801",
-      "title": "What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work",
-      "category": "2026 · Core & World RL",
-      "domain": "policy-trust",
-      "year": 2026,
-      "authors": "Sushant Mehta, Edwin Chen",
-      "description": "(2026-12-31) — Professional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-writt…",
-      "publishedAt": "2026-12-31",
-      "venue": "",
-      "hasMath": false,
-      "url": "https://arxiv.org/abs/2612.49801",
-      "file": "",
-      "body": "# What Expert Tasks Teach Inkling: Reinforcement Learning for Professional Work\n\nFirst public date: 2026-12-31.\n\nAuthors: Sushant Mehta, Edwin Chen.\n\nClassification: 2026 · Core & World RL (live auto-indexed preprint).\n\n## Abstract & key idea\n\nProfessional work often turns on a detail that the request does not mention, such as a line in a patient's chart that makes a routine discharge unsafe. We ask how far reinforcement learning (RL) on expert-written tasks improves a model at such work. We post-train Inkling 2 Small, an open-weight model, on 3,874 such tasks, one model each for healthcare, finance, and law and one for tax and accounting, with the reward computed from each task's expert rubric. On Dayjob, Surge's benchmark of long workplace assignments, an attempt passes if it meets at least 95% of its task's criteria and, in law, also survives a check for false statements. The pass rate rises from 10.1% to 37.2% in healthcare, from 14.0% to 24.8% in finance, from 2.0% to 11.0% in law, and from 1.2% to 6.4% in tax, with a smaller and less certain gain in accounting (3.6% to 6.0%). Tools, time limit, and criterion judge all differ from training. In healthcare, training closes about two thirds of the gap to the best of the 56 models on the public leaderboard. Healthcare improves most on urgency, follow-up, and diagnosis, finance more evenly, and documents in both leave out less of what is required. In both domains, the trained model also more often acts on the detail that should decide a case instead of mentioning it and moving on.\n\n## Evidence boundary\n\nThis entry was automatically indexed from live public research feeds on 2026-12-31 and reflects the authors' public preprint abstract (`arXiv:2612.49801`). Separate reinforcement-learning training claims from purely supervised or world-model components when comparing against manually curated notes.\n\n## Sources and artifacts\n\n* Paper: [arXiv:2612.49801](https://arxiv.org/abs/2612.49801)\n* PDF: [arXiv PDF](https://arxiv.org/pdf/2612.49801)",
       "live": true,
       "githubRepo": "",
       "projectPage": ""
