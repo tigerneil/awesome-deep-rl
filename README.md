@@ -134,6 +134,7 @@ Latest curated notes, ordered by first public date. Conference acceptances (Neur
 * [RLiD: Decision-plane RL for language agents](RLiD.md) — 2 Nov 2026. Single-pass action-menu optimization and trajectory distillation.
 * [ANTE: Verified-belief world models for coding agents](ANTE.md) — 11 Oct 2026. Pre-action outcome forecasts and belief-anchored credit on SWE-bench.
 * [EnvACE: Environment rehearsal for agentic RL](EnvACE.md) — 6 Aug 2026. Tool-agent RL; not a physical-robot result.
+* [SPADER: Step-wise credit assignment and diverse exploration for search agents](https://aclanthology.org/2026.emnlp-main.894/) — Jun 2026 arXiv · **EMNLP 2026**. Compares parallel tool-use trajectories step by step and rewards diverse answer discovery in multi-answer QA. ([code](https://github.com/KhanCold/spader))
 * [SkillRL: Recursive skill-augmented agentic RL](SkillRL.md) — 9 Feb 2026 · **NeurIPS 2026**. Co-evolves an experience-distilled hierarchical `SkillBank` alongside GRPO policy updates.
 * [SDPO: Reinforcement learning via self-distillation](SDPO.md) — 28 Jan 2026 · **ICML 2026**. Token-level on-policy distillation from a feedback-conditioned self-teacher across code, tools, and science.
 * [MemRL: Runtime RL on episodic agent memory](MemRL.md) — 6 Jan 2026 · **NeurIPS 2026**. Non-parametric Q-value utility updates for two-phase episodic memory retrieval.
